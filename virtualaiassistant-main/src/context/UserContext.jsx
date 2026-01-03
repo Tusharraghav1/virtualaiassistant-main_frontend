@@ -6,7 +6,7 @@ export const UserDataContext = createContext()
 
 function UserContext({children}) {
 
-const serverUrl = "https://virtualai-backend.onrender.com"
+const serverUrl = import.meta.env.VITE_BASE_URL;
 
 
 const [userData, setUserData]= useState(null)
